@@ -26,7 +26,7 @@
     "home": "Nanning, Guangxi"
   },
   "major": "Network & New Media",
-  "role": "AstrBot Plugin Developer",
+  "role": ["AstrBot Plugin Developer", "PEAK Mod Developer"],
   "contributor_of": ["AstrBot", "LingChat", "slugcatpet", "ChatAPI"],
   "interests": ["Coding", "LLM Agents", "Full-Stack Dev", "Open Source"],
   "hobbies": ["Speedcubing", "Piano", "FPS Gaming", "Bilibili Content Creator"],
@@ -91,6 +91,21 @@ I'm **DBJD-CR** （大饼鸡蛋），一名热爱开源社区与 AI 开发的探
 ### [代码统计](https://github.com/Pancakes-Labs/astrbot_plugin_count_loc)
 
 一个为 AstrBot 设计的公开代码仓库行数统计分析插件。可对任意公开的 GitHub 或 GitLab 仓库的代码指标进行快捷获取和分析。
+
+</td>
+</tr>
+</table>
+
+<!-- 我的其他项目 -->
+## 🎮 Beyond AstrBot
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+### [PeakCSR](https://github.com/DBJD-CR/PeakCSR)
+
+一个为《PEAK》打造的 MCSR 风格的实时同种子 1v1 同步竞速排位天梯扩展模组。
 
 </td>
 </tr>
@@ -407,6 +422,9 @@ def my_progress(t, ddl):
   </a>
   <a href="https://steamcommunity.com/profiles/76561199221967131/">
     <img src="https://img.shields.io/badge/Steam-76561199221967131-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" />
+  </a>
+  <a href="https://afdian.com/a/pancakeslabs">
+    <img src="https://img.shields.io/badge/Afdian-%E7%88%B1%E5%8F%91%E7%94%B5-946CE6?style=for-the-badge" alt="爱发电" />
   </a>
 </p>
 
