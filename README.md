@@ -289,28 +289,28 @@ Windows 桌面宠物：让 Rain World 的蛞蝓猫住在你的屏幕上。
   
   <!-- WakaTime Section -->
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C064%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C071%20hrs%2010%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-519%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-525%20hrs%2050%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                165 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
-🌆 Daytime                609 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
-🌃 Evening                1838 commits        █████████████░░░░░░░░░░░░   50.03 % 
-🌙 Night                  1062 commits        ███████░░░░░░░░░░░░░░░░░░   28.91 % 
+🌞 Morning                165 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
+🌆 Daytime                609 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
+🌃 Evening                1848 commits        █████████████░░░░░░░░░░░░   50.16 % 
+🌙 Night                  1062 commits        ███████░░░░░░░░░░░░░░░░░░   28.83 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   413 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.24 % 
-Tuesday                  353 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
-Wednesday                578 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
-Thursday                 474 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
-Friday                   636 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
-Saturday                 617 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.79 % 
-Sunday                   603 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
+Monday                   423 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
+Tuesday                  353 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
+Wednesday                578 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
+Thursday                 474 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
+Friday                   636 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.26 % 
+Saturday                 617 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.75 % 
+Sunday                   603 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
 ```
 
 
@@ -318,36 +318,36 @@ Sunday                   603 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   4 hrs 41 mins       █████████░░░░░░░░░░░░░░░░   37.01 % 
-C#                       3 hrs 51 mins       ████████░░░░░░░░░░░░░░░░░   30.41 % 
-JavaScript               1 hr 39 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.15 % 
-Markdown                 1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
-JSON                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
+Python                   5 hrs 4 mins        ██████████░░░░░░░░░░░░░░░   39.56 % 
+C#                       4 hrs 29 mins       █████████░░░░░░░░░░░░░░░░   35.05 % 
+JavaScript               1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
+Markdown                 37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
+JSON                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
 
 🔥 Editors: 
-Cursor                   12 hrs 39 mins      █████████████████████████   100.00 % 
+Cursor                   12 hrs 48 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-PeakCSR                  7 hrs 11 mins       ██████████████░░░░░░░░░░░   56.75 % 
-astrbot_plugin_proactive_4 hrs 35 mins       █████████░░░░░░░░░░░░░░░░   36.30 % 
-astrbot_plugin_peakcsr   52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+PeakCSR                  6 hrs 57 mins       ██████████████░░░░░░░░░░░   54.30 % 
+astrbot_plugin_proactive_4 hrs 58 mins       ██████████░░░░░░░░░░░░░░░   38.83 % 
+astrbot_plugin_peakcsr   52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
 
 💻 Operating System: 
-Windows                  12 hrs 39 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 48 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 15 mins (88.86%)
+⏱ AI Coding Time: 11 hrs 40 mins (91.15%)
 
-✍️ 0 lines written by AI, 6,501 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 6,560 lines written by hand (0.0% AI-written)
 
-🔤 186,235,987 Input Tokens, 1,428,838 Output Tokens
+🔤 178,342,334 Input Tokens, 1,705,363 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 0 AI Prompts
+🧠 20 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
@@ -369,7 +369,7 @@ PowerShell               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026年12月14日 19:50:23 UTC+8
+ Last Updated on 2026年12月16日 01:54:02 UTC+8
 <!--END_SECTION:waka-->
 
 </details>
