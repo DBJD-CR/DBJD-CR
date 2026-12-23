@@ -289,9 +289,9 @@ Windows 桌面宠物：让 Rain World 的蛞蝓猫住在你的屏幕上。
   
   <!-- WakaTime Section -->
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C097%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C106%20hrs%2032%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-551%20hrs%2045%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-560%20hrs-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -318,35 +318,35 @@ Sunday                   632 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-C#                       11 hrs 52 mins      █████████░░░░░░░░░░░░░░░░   37.55 % 
-JavaScript               6 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   20.83 % 
-Python                   3 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
-JSON                     3 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
-Go                       2 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
+C#                       12 hrs 36 mins      █████████░░░░░░░░░░░░░░░░   35.09 % 
+JavaScript               6 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   18.95 % 
+Python                   5 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
+Go                       4 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
+JSON                     3 hrs 37 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
 
 🔥 Editors: 
-Cursor                   31 hrs 37 mins      █████████████████████████   100.00 % 
+Cursor                   35 hrs 56 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-PeakCSR                  27 hrs 48 mins      ██████████████████████░░░   87.94 % 
-astrbot_plugin_proactive_3 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
+PeakCSR                  30 hrs 32 mins      █████████████████████░░░░   84.96 % 
+astrbot_plugin_proactive_5 hrs 24 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
 
 💻 Operating System: 
-Windows                  31 hrs 37 mins      █████████████████████████   100.00 % 
+Windows                  35 hrs 56 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 30 hrs 36 mins (96.78%)
+⏱ AI Coding Time: 34 hrs 10 mins (95.06%)
 
-✍️ 0 lines written by AI, 16,769 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 17,645 lines written by hand (0.0% AI-written)
 
-🔤 632,127,384 Input Tokens, 9,345,922 Output Tokens
+🔤 635,115,316 Input Tokens, 9,000,619 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 54 AI Sessions, 0 AI Prompts
+🧠 56 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
@@ -368,7 +368,7 @@ PowerShell               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026年12月22日 13:06:50 UTC+8
+ Last Updated on 2026年12月23日 12:16:13 UTC+8
 <!--END_SECTION:waka-->
 
 </details>
